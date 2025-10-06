@@ -1,0 +1,6 @@
+@LawLedger_HostAddress = http://localhost:5111
+
+GET {{LawLedger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
